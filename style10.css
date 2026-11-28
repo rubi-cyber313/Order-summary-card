@@ -1,0 +1,215 @@
+:root {
+    --pale-blue: hsl(225, 100%, 94%);
+    --very-pale-blue: hsl(225, 100%, 98%);
+    --desaturated-blue: hsl(224, 23%, 55%);
+    --dark-blue: hsl(223, 47%, 23%);
+    --bright-blue: hsl(245, 75%, 52%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--pale-blue);
+    background-image: url("images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 1rem;
+    color: var(--desaturated-blue);
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+article {
+    width: 28.125rem;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 1.375rem 2.1875rem rgba(56, 42, 225, 0.10);
+}
+
+.music-ill {
+    display: block;
+    width: 100%;
+    height: 13.75rem;
+    object-fit: cover;
+}
+
+h1 {
+    margin: 2.775rem 1.5rem 1.3rem;
+    color: var(--dark-blue);
+    font-size: 1.75rem;
+    line-height: 1.25;
+    font-weight: 900;
+}
+
+.para {
+    max-width: 22.125rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.plan {
+    width: 22.125rem;
+    height: 6.125rem;
+    margin: 1.25rem auto 2rem;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0.75rem;
+    background-color: var(--very-pale-blue);
+}
+
+.annual {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.annual img {
+    width: 3rem;
+    height: 3rem;
+}
+
+.annual div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    text-align: left;
+}
+
+.annual p {
+    margin: 0;
+    line-height: 1.25;
+}
+
+.annual p:first-child {
+    color: var(--dark-blue);
+    font-weight: 900;
+}
+
+.plan a {
+    color: var(--bright-blue);
+    font-size: 0.9375rem;
+    font-weight: 700;
+}
+
+.plan a:hover,
+.plan a:focus-visible {
+    color: hsl(245, 83%, 68%);
+    text-decoration: none;
+}
+
+.payment {
+    width: 22.125rem;
+    height: 3.125rem;
+    margin: 0 auto 1.875rem;
+    border: 0;
+    border-radius: 0.6875rem;
+    background: var(--bright-blue);
+    box-shadow: 0 1.25rem 1.25rem rgba(56, 42, 225, 0.18);
+    color: #fff;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.payment:hover,
+.payment:focus-visible {
+    background: hsl(245, 83%, 68%);
+}
+
+.cancel {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 2.9125rem;
+    color: var(--desaturated-blue);
+    font-size: 0.9375rem;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.cancel:hover,
+.cancel:focus-visible {
+    color: var(--dark-blue);
+}
+
+.attribution {
+    display: block;
+}
+
+@media (max-width: 31.25rem) {
+    body {
+        background-image: url("images/pattern-background-mobile.svg");
+        background-size: 100% 12.125rem;
+    }
+
+    main {
+        padding: 1.5rem;
+    }
+
+    article {
+        width: 20.4375rem;
+        border-radius: 1.25rem;
+    }
+
+    .music-ill {
+        height: 10rem;
+    }
+
+    h1 {
+        margin: 1.875rem 1.25rem 0.875rem;
+        font-size: 1.375rem;
+    }
+
+    .para {
+        max-width: 18.125rem;
+        padding: 0 1.25rem;
+        font-size: 0.9375rem;
+        line-height: 1.65;
+    }
+
+    .plan {
+        width: 17.4375rem;
+        height: 5.0625rem;
+        margin: 1.5rem auto;
+        padding: 1rem;
+    }
+
+    .annual {
+        gap: 1.125rem;
+    }
+
+    .annual p {
+        font-size: 0.875rem;
+    }
+
+    .plan a {
+        font-size: 0.8125rem;
+    }
+
+    .payment {
+        width: 17.4375rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .cancel {
+        margin-bottom: 2rem;
+    }
+}
