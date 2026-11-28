@@ -4,6 +4,7 @@
     --desaturated-blue: hsl(224, 23%, 55%);
     --dark-blue: hsl(223, 47%, 23%);
     --bright-blue: hsl(245, 75%, 52%);
+    --color: hsl(228, 45%, 44%);
 }
 
 * {
@@ -159,7 +160,7 @@ h1 {
     }
 
     .attribution a {
-      color: hsl(228, 45%, 44%);
+      color:var(--color);
     }
 
 @media (max-width: 31.25rem) {
